@@ -117,7 +117,8 @@
     <h2>选官方素材与实拍边界</h2>
     <dl class="assets">
       <div><dt><a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">猫头与状态猫 ↗</a></dt><dd>绿猫充沛、紫猫平稳、杏橙猫偏低、粉猫恢复。按原稿中的状态选角色；场景优先查<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=illustrations">官方插画库</a>。</dd></div>
-      <div><dt><a href="#sg-product-capture">App 与表盘截图</a></dt><dd>从完整产品运行时取图，按下方标准核实来源。展示日历同步时，也要核对 App 时段与实际写入的日历事件。</dd></div>
+      <div><dt><a id="app-screens-link" href="https://designonline-ui.vercel.app/portal/zoomie-app-screens/">App 截图素材 ↗</a></dt><dd>海报里的 App 画面统一从这里取图。按页面、猫咪状态、时段和深浅模式选图，下载原始 PNG 放入机框。关心页的双人 Memoji 仅用于模拟共享示意。</dd></div>
+      <div><dt><a href="#sg-product-capture">表盘截图与跨端核对</a></dt><dd>表盘从运行中的手表系统截取。手机与手表同框时核对两端时刻和状态；展示日历同步时核对实际写入的日历事件。</dd></div>
       <div><dt><a href="https://designonline-ui.vercel.app/portal/catus-rhythm/watch-01/watch-images/#lavender-silicone">Apple Watch ↗</a></dt><dd>本系列使用浅紫云纹硅胶款。读表盘用 W01 正面，展示机身厚度可用 W02 斜侧面。</dd></div>
       <div><dt>实拍照片</dt><dd>手腕、桌面、床头等生活实拍以自然窗光、干净背景、低饱和为主，不套厚重滤镜；需叠放文字时优先留出素净空白区。</dd></div>
       <div><dt>AI 生成边界</dt><dd>AI 仅用于毛绒小猫场景或氛围底图，构图时预留文字空白区。绝不用 AI 直接生成 App 界面、表盘细节或海报中文。</dd></div>
@@ -126,7 +127,8 @@
 
   <section id="sg-product-capture">
     <h2>产品宣传截图标准</h2>
-    <p><strong>只有原始健康样本可以模拟。读者在屏幕上看到的每个结果，都必须由完整产品通过正常流程生成。</strong></p>
+    <p>素材库缺少所需画面时，按下列标准补拍原生 App 截图。将原始 PNG 和来源记录收入截图素材库后，再用于海报。</p>
+    <p><strong>展示实际计算或同步结果时，只有原始健康样本可以模拟。屏幕上的结果必须由完整产品通过正常流程生成。</strong></p>
     <ol class="steps">
       <li><strong>选对版本，使用隔离模拟器</strong>
         <p>从干净的产品源码构建完整 Release 版，记录提交和构建号。用空白 iPhone 模拟器走正常启动、引导和授权；展示手表时，配对 watchOS 模拟器。宣传特定已分发版本时，另行核对截图构建与该版本的对应关系。全程无需个人手机或个人健康记录。</p></li>
@@ -157,6 +159,7 @@
     <p>只针对这一张的特殊调整，留在当篇即可。Rik 每次出图前先扫一眼下方变更记录，让初版图越来越接近终稿、持续降低精调成本。</p>
     <p>定稿合入 DesignOnline 的 <code>main</code> 后，官网自动同步。普通保存只更新本地草稿。</p>
     <dl class="changelog">
+      <div><dt>2026-12-03</dt><dd>海报中的 App 画面统一从「App 截图素材」下载原始 PNG，新增画面先补拍入库。</dd></div>
       <div><dt>2026-12-03</dt><dd>补充产品宣传截图标准，明确原始健康样本、正式计算、跨端同步及原屏留档的要求。01 v22 为验收实例。</dd></div>
       <div><dt>2026-12-03</dt><dd>09、10 两张星夜招募海报沿用同尺寸的反白猫头与白色字标。</dd></div>
       <div><dt>2026-12-03</dt><dd>海报库 01–07 选用《今日精力曲线》的 80% 猫头与字标组合，沿用原左上定位及各张配色。</dd></div>
@@ -165,5 +168,14 @@
     <a class="gallery-link" href="./?brand=zoomie&amp;view=posters">查看本地海报库 ↗</a>
   </section>
 </main>
+<script>
+  // The distributed guide links to DesignOnline. A local portal preview uses its own gallery.
+  const gallery = document.getElementById('app-screens-link');
+  if (location.protocol === 'file:' && location.pathname.endsWith('/portal/zoomie-social-guide.html')) {
+    gallery.href = '../output/zoomie-app-screens-review/原图审阅.html';
+  } else if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+    gallery.href = './zoomie-app-screens/';
+  }
+</script>
 </body>
 </html>
