@@ -117,11 +117,27 @@
     <h2>选官方素材与实拍边界</h2>
     <dl class="assets">
       <div><dt><a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">猫头与状态猫 ↗</a></dt><dd>绿猫充沛、紫猫平稳、杏橙猫偏低、粉猫恢复。按原稿中的状态选角色；场景优先查<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=illustrations">官方插画库</a>。</dd></div>
-      <div><dt><a href="https://designonline-ui.vercel.app/portal/catus-rhythm/">App 与日历 ↗</a></dt><dd>取当前批准页面的真实截图，保留界面原字。多设备同框时核对日期、时刻、状态与头像。</dd></div>
+      <div><dt><a href="#sg-product-capture">App 与表盘截图</a></dt><dd>从完整产品运行时取图，按下方标准核实来源。展示日历同步时，也要核对 App 时段与实际写入的日历事件。</dd></div>
       <div><dt><a href="https://designonline-ui.vercel.app/portal/catus-rhythm/watch-01/watch-images/#lavender-silicone">Apple Watch ↗</a></dt><dd>本系列使用浅紫云纹硅胶款。读表盘用 W01 正面，展示机身厚度可用 W02 斜侧面。</dd></div>
       <div><dt>实拍照片</dt><dd>手腕、桌面、床头等生活实拍以自然窗光、干净背景、低饱和为主，不套厚重滤镜；需叠放文字时优先留出素净空白区。</dd></div>
       <div><dt>AI 生成边界</dt><dd>AI 仅用于毛绒小猫场景或氛围底图，构图时预留文字空白区。绝不用 AI 直接生成 App 界面、表盘细节或海报中文。</dd></div>
     </dl>
+  </section>
+
+  <section id="sg-product-capture">
+    <h2>产品宣传截图标准</h2>
+    <p><strong>只有原始健康样本可以模拟。读者在屏幕上看到的每个结果，都必须由完整产品通过正常流程生成。</strong></p>
+    <ol class="steps">
+      <li><strong>选对版本，使用隔离模拟器</strong>
+        <p>从干净的产品源码构建完整 Release 版，记录提交和构建号。用空白 iPhone 模拟器走正常启动、引导和授权；展示手表时，配对 watchOS 模拟器。宣传特定已分发版本时，另行核对截图构建与该版本的对应关系。全程无需个人手机或个人健康记录。</p></li>
+      <li><strong>只写健康输入，让 App 算结果</strong>
+        <p>通过 HealthKit 写入带时间戳、明确标为合成的原始样本，例如睡眠阶段、心率和心率变异性（HRV）。由 App 正常读取并算出精力曲线、分数、状态猫、时段和关心卡。需要某种猫时，选算法实际算出该状态的时刻。直接指定分数、曲线或回升文案的图只供内部排版。</p></li>
+      <li><strong>展示哪项功能，就验证到哪一步</strong>
+        <p>双设备同框时，确认手机经 WatchConnectivity 发出结果、手表收到并刷新表盘，再在同一分钟用系统截取两端原屏。核对日期、手机状态栏、曲线当前点、表盘时钟，以及两端的状态和下一次状态变化时间。宣传「对方能看到」时，还要用两个已授权的测试账号正常配对，在接收端看到对应关心卡；本机算出卡片只验证了计算。</p></li>
+      <li><strong>只排版，保留屏幕内容和依据</strong>
+        <p>整张系统原图置入机框，只做等比缩放、机框透视和边缘裁切。屏幕里的字、数值、猫和曲线随整张原图变换。禁止单独改字、补画曲线，或用旧合成图、网页设计稿、AI 重画的界面充当产品原屏。保存原始 PNG、截图时间与 SHA-256、样本来源、构建记录及相关计算或同步证据。交付前对照原屏检查高清成图和手机缩略图。</p></li>
+    </ol>
+    <p><strong>01《女性精力曲线》v22 验收实例。</strong>本张指定紫猫。App 读取 42 夜合成健康样本，算出 88 分、回升中、17:00 进入傍晚高峰。手机状态栏、曲线当前点和手表均为 15:48。这些数字是这次运行的结果。该次验证了本机关心卡计算和手表同步，跨账号接收尚未验证。</p>
   </section>
 
   <section id="sg-donts">
@@ -141,6 +157,7 @@
     <p>只针对这一张的特殊调整，留在当篇即可。Rik 每次出图前先扫一眼下方变更记录，让初版图越来越接近终稿、持续降低精调成本。</p>
     <p>定稿合入 DesignOnline 的 <code>main</code> 后，官网自动同步。普通保存只更新本地草稿。</p>
     <dl class="changelog">
+      <div><dt>2026-12-03</dt><dd>补充产品宣传截图标准，明确原始健康样本、正式计算、跨端同步及原屏留档的要求。01 v22 为验收实例。</dd></div>
       <div><dt>2026-12-03</dt><dd>09、10 两张星夜招募海报沿用同尺寸的反白猫头与白色字标。</dd></div>
       <div><dt>2026-12-03</dt><dd>海报库 01–07 选用《今日精力曲线》的 80% 猫头与字标组合，沿用原左上定位及各张配色。</dd></div>
       <div><dt>2026-12-03</dt><dd>对齐新协作流（Rik 按规范出初版图 → Suki 精调 → 反馈写回规范）；社媒海报左上标识统一改为单独猫头；补充官号与个人号边界、封面双列标准、安全区、实拍/AI 边界与不做清单。</dd></div>
