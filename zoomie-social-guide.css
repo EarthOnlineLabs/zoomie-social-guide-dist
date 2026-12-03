@@ -1,3 +1,4 @@
+/* Published together with the approved guide HTML when finalized on main. */
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--c-surface); color: var(--c-ink); font: 400 17px/22px var(--c-font); }
 main { max-width: 680px; margin-inline: auto; padding: var(--c-space-12) var(--c-space-6) var(--c-space-16); }
