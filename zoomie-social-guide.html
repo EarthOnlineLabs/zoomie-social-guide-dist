@@ -6,7 +6,7 @@
   <title>Zoomie 社媒视觉规范 · 本地审阅稿</title>
   <link rel="stylesheet" href="../brand/catus/tokens.css">
   <link rel="stylesheet" href="../brand/catus/spacing.css">
-  <link rel="stylesheet" href="./zoomie-social-guide.css?v=reading-5">
+  <link rel="stylesheet" href="./zoomie-social-guide.css?v=reading-6">
 </head>
 <body class="catus-view">
 <main>
@@ -16,6 +16,13 @@
     <p>Rik 写稿时直接按本规范出初版图，流转给 Suki 精调定稿。<br>每次精调沉淀出的共识，持续反馈写回本规范。</p>
     <p class="scope">本规范适用于 Zoomie 官号图文海报。开发者个人号以实拍与原生态截图为主，不加统一猫头标识，不套官号海报框。</p>
   </header>
+
+  <section id="sg-agent">
+    <h2>发给 Agent 的提示词</h2>
+    <p id="agent-prompt">请先读这份 Zoomie 社媒视觉规范，再按我的稿子从官方素材库选素材，做出小红书官号海报初稿。<br><a href="https://designonline-ui.vercel.app/portal/zoomie-social-guide">https://designonline-ui.vercel.app/portal/zoomie-social-guide</a></p>
+    <button type="button" id="copy-prompt" hidden>复制提示词</button>
+    <span class="edition" role="status" id="copy-status"></span>
+  </section>
 
   <section id="sg-direction">
     <h2>协作怎么走</h2>
@@ -174,6 +181,24 @@
   </section>
 </main>
 <script>
+  const promptText = document.getElementById('agent-prompt');
+  const copyButton = document.getElementById('copy-prompt');
+  const copyStatus = document.getElementById('copy-status');
+  copyButton.hidden = false;
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(promptText.innerText);
+      copyStatus.textContent = '已复制';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(promptText);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      copyStatus.textContent = '已选中，请手动复制';
+    }
+  });
+
   // The distributed guide links to DesignOnline. A local portal preview uses its own gallery.
   const gallery = document.getElementById('app-screens-link');
   if (!location.pathname.includes('/portal/')) {

@@ -21,6 +21,20 @@ article > p + p, section > p + p { margin-top: var(--c-space-3); }
 .example figcaption { margin: 0; font: inherit; color: inherit; }
 .example figcaption p + p { margin-top: var(--c-space-3); }
 .reference { padding-left: var(--c-space-4); border-left: 2px solid var(--c-purple-200); }
+#agent-prompt { overflow-wrap: anywhere; }
+#copy-prompt {
+  min-height: 44px;
+  margin-top: var(--c-space-2);
+  padding: 0 var(--c-space-4);
+  border: 0;
+  border-radius: var(--c-space-2);
+  background: var(--c-purple-100);
+  color: var(--c-purple-700);
+  font: inherit;
+  cursor: pointer;
+}
+#copy-prompt:hover { text-decoration: underline; }
+#copy-prompt:focus-visible { outline: 2px solid var(--c-purple-700); outline-offset: 2px; }
 a, summary { color: var(--c-purple-700); text-underline-offset: 3px; }
 a:hover, summary:hover { text-decoration: underline; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--c-purple-700); outline-offset: 2px; border-radius: 4px; }
