@@ -6,48 +6,104 @@
   <title>Zoomie 社媒视觉规范 · 本地审阅稿</title>
   <link rel="stylesheet" href="../brand/catus/tokens.css">
   <link rel="stylesheet" href="../brand/catus/spacing.css">
-  <link rel="stylesheet" href="./zoomie-social-guide.css?v=reading-6">
+  <link rel="stylesheet" href="./zoomie-social-guide.css?v=production-flow-2">
 </head>
 <body class="catus-view">
 <main>
   <header>
-    <p class="edition">小红书官号海报 · 本地审阅稿</p>
+    <p class="edition">小红书官号海报</p>
     <h1>Zoomie 社媒视觉规范</h1>
-    <p>Rik 写稿时直接按本规范出初版图，流转给 Suki 精调定稿。<br>每次精调沉淀出的共识，持续反馈写回本规范。</p>
-    <p class="scope">本规范适用于 Zoomie 官号图文海报。开发者个人号以实拍与原生态截图为主，不加统一猫头标识，不套官号海报框。</p>
+    <p class="scope">开发者个人号无需统一的品牌标识。</p>
   </header>
 
   <section id="sg-agent">
     <h2>发给 Agent 的提示词</h2>
-    <p id="agent-prompt">请先读这份 Zoomie 社媒视觉规范，再按我的稿子从官方素材库选素材，做出小红书官号海报初稿。构思时可以从规范里的「社媒参考图」找排版思路，从「插画灵感」找角色和场景的表现方式。<br><a href="https://designonline-ui.vercel.app/portal/zoomie-social-guide">https://designonline-ui.vercel.app/portal/zoomie-social-guide</a></p>
+    <p id="agent-prompt">按原稿和这份规范，从官方素材库选图，制作小红书官号海报初稿。<br><a href="https://designonline-ui.vercel.app/portal/zoomie-social-guide">https://designonline-ui.vercel.app/portal/zoomie-social-guide</a></p>
     <button type="button" id="copy-prompt" hidden>复制提示词</button>
     <span class="edition" role="status" id="copy-status"></span>
   </section>
 
   <section id="sg-direction">
-    <h2>协作怎么走</h2>
+    <h2>出图与审稿</h2>
     <ol class="steps">
-      <li><strong>Rik 写稿，按规范直接出初版图</strong>
-        <p>写稿时先扫一眼底部最新变更，直接对照本规范选素材、定色系与构图，导出 1080 × 1440 PNG 随稿流转。封面先过手机双列可读关，内页每张只讲一件事。</p></li>
-      <li><strong>Suki 审图，做视觉精调</strong>
-        <p>收到初版图后，核对文案、界面准确性与品牌质感，针对细节、字距、留白、整组滑图连贯性与官号九宫格透气度做精修定稿。</p></li>
-      <li><strong>精调反馈沉淀回本规范</strong>
-        <p>单张的特殊调整留在当篇；值得以后沿用的做法和反复踩的坑，由 Suki 写回本规范并更新样张，下一篇直接按新版执行。</p></li>
+      <li><p><strong>Rik 出稿</strong>　确认文字稿，并按稿<a href="#sg-production">制作初版海报图</a>。</p></li>
+      <li><p><strong>提交审稿台</strong>　Rik 将确认的文字稿和初版海报图一并提交。</p></li>
+      <li><p><strong>Suki 精修</strong>　从审稿台取出两份材料，按确认的文字稿精修海报图。</p></li>
     </ol>
-    <figure class="example">
-      <a href="./catus-rhythm/posters/assets/xhs/launch/02-01-cover-v32-3240.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-01-cover-v32-hd.webp" alt="01《女性精力曲线》：紫色封面上，iPhone 与 Apple Watch 均显示 17:48，紫猫正在回升" width="600" height="800"></a>
-      <figcaption>
-        <h3>初版图要做到什么程度</h3>
-        <p class="edition">海报库 01《女性精力曲线》v32 · 点击查看高清原图</p>
-        <p><strong>标题</strong>　「女性精力曲线」六个白字横排居中，缩到手机双列时仍能读全。</p>
-        <p><strong>主画面</strong>　右侧 iPhone 展示当天的精力曲线，左侧 Apple Watch 显示同一时刻的回升状态。</p>
-        <p><strong>构图与配色</strong>　左上放反白猫头和 zoomie 字标。浅紫弧面从深紫背景中托出两台设备，手机上沿轻遮标题字脚。</p>
-      </figcaption>
-    </figure>
+  </section>
+
+  <section id="sg-production">
+    <h2>初版海报出图流程</h2>
+    <p class="production-inspiration">需要插画时，去<a href="https://designonline-ui.vercel.app/portal/zoomie-illustration-inspiration/">插画灵感</a>找画法，主体优先用<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">Zoomie IP</a>。</p>
+
+    <article>
+      <header class="production-heading">
+        <h3>产品介绍</h3>
+        <p>去<a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/">社媒参考图</a>找构图和布局，按这篇要展示的功能调整。手机用<a href="#sg-product-capture">App 截图素材</a>原图，手表用<a href="https://designonline-ui.vercel.app/portal/catus-rhythm/watch-01/watch-images/">Apple Watch 素材</a>。</p>
+      </header>
+      <div class="production-pair">
+        <div class="production-branch">
+          <a class="production-image" href="./catus-rhythm/posters/assets/xhs/launch/02-01-cover-v32-3240.png" aria-label="查看《女性精力曲线》封面原图"><img src="./catus-rhythm/posters/assets/xhs/launch/02-01-cover-v32-hd.webp" alt="封面用手机和手表展示 Zoomie 的精力曲线" width="600" height="800" loading="lazy"></a>
+          <div><h4>封面</h4><p>大字点明产品用途，用代表性的产品画面做主体。手机和手表可按主题单独展示或同框。</p></div>
+        </div>
+        <div class="production-branch">
+          <a class="production-image" href="./catus-rhythm/posters/assets/xhs/launch/02-03-watch-v17-3240.png" aria-label="查看《抬腕看精力》内页原图"><img src="./catus-rhythm/posters/assets/xhs/launch/02-03-watch-v17-hd.webp" alt="内页放大正面表盘，展示当前状态和时刻" width="600" height="800" loading="lazy"></a>
+          <div><h4>内页</h4><p>每张展示一个功能。讲抬腕看精力，就放大正面表盘，保留时刻和状态。</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <header class="production-heading">
+        <h3>科普图解</h3>
+        <p>去<a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/#R031">社媒参考图的「科普图文」</a>找构图和布局灵感，主体优先用 Zoomie IP。</p>
+      </header>
+      <div class="production-pair">
+        <div class="production-branch">
+          <a class="production-image" href="https://designonline-ui.vercel.app/portal/zoomie-social-references/#R035" aria-label="查看科普封面参考《小鸟为什么喜欢歪头杀？》"><img src="./zoomie-social-references/previews/science/r035-birds-head-tilt-cover.webp" alt="科普参考封面用问句和不同姿态的鸟点题" width="840" height="1115" loading="lazy"></a>
+          <div><h4>封面</h4><p>用一句问题配一张能看懂的图。讲精力起伏，可用同刻度的直线和起伏线做对照。</p></div>
+        </div>
+        <div class="production-branch">
+          <a class="production-image" href="https://designonline-ui.vercel.app/portal/zoomie-social-references/#R036" aria-label="查看科普内页参考《很多鸟主要依赖单眼视觉》"><img src="./zoomie-social-references/previews/science/r036-bird-monocular-vision.webp" alt="科普参考内页用扇形示意图展示鸟的视野" width="840" height="1111" loading="lazy"></a>
+          <div><h4>内页</h4><p>用曲线、时间线或示意图拆原理。标注贴近对应位置，示意图加「示意」字样。</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <header class="production-heading">
+        <h3>痛点共鸣</h3>
+        <p>用 Zoomie IP 做主体，按稿件里的情绪选状态猫和场景。</p>
+      </header>
+      <div class="production-pair production-pair--single">
+        <div class="production-branch">
+          <a class="production-image" href="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.png" aria-label="查看《困倦低谷》封面原图"><img src="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.webp" alt="杏橙猫和键盘组成困倦的工作场景" width="600" height="800" loading="lazy"></a>
+          <div><h4>封面</h4><p>选一个熟悉的生活瞬间，用动作和道具表现感受。比如让杏橙猫趴在键盘旁，保留趴姿和眼神。</p></div>
+        </div>
+      </div>
+    </article>
+
+    <article>
+      <header class="production-heading">
+        <h3>招募活动</h3>
+        <p>从<a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/">社媒参考图</a>找构图和布局灵感，按本次招募的对象与重点做新的版式。</p>
+      </header>
+      <div class="production-pair">
+        <div class="production-branch">
+          <a class="production-image" href="./catus-rhythm/posters/assets/xhs/launch/recruit-dark-v28-3240.png" aria-label="查看招募封面原图"><img src="./catus-rhythm/posters/assets/xhs/launch/recruit-dark-v28-hd.webp" alt="招募对象用大字呈现，手机画面放在下方" width="600" height="800" loading="lazy"></a>
+          <div><h4>封面</h4><p>大字写清招谁、参加什么。用产品画面说明参与后会体验什么。</p></div>
+        </div>
+        <div class="production-branch">
+          <a class="production-image" href="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.png" aria-label="查看《参与内测》内页原图"><img src="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.webp" alt="招募内页用小标题分组说明参加内测的事项" width="600" height="800" loading="lazy"></a>
+          <div><h4>内页</h4><p>按确认稿分组排参与条件、准备事项和参加方式。用小标题带正文。</p></div>
+        </div>
+      </div>
+    </article>
+    <p class="production-finish"><strong>核对并导出</strong>　对照确认稿验字、验图，缩小检查封面，再按<a href="#sg-layout">导出规格</a>交 PNG。</p>
   </section>
 
   <section id="sg-type">
-    <h2>固定的品牌规则</h2>
+    <h2>字体、标识与配色</h2>
     <article>
       <h3>海报字体</h3>
       <p><strong>大标题、英文、数字</strong>用阿里妈妈数黑体 Bold。段标题、副标题和正文里的英文字母与阿拉伯数字也用这款字体。</p>
@@ -62,45 +118,45 @@
 
     <article>
       <h3>左上品牌标识</h3>
-      <p>海报库 01–07、09、10 沿用《今日精力曲线》选定的组合：官方猫头与小写 <span lang="en">zoomie</span> 字标的大小和间距一起缩至原版的 80%。其他系列默认使用单独猫头。</p>
-      <p>根据背景选毛绒、反白或墨色猫头，让耳朵和眼睛都能辨认。</p>
+      <p>默认在左上放官方猫头，按背景选毛绒、反白或墨色款，确保耳朵和眼睛清楚。海报库 01–07、09、10 沿用 02 选定的官方猫头与小写 <span lang="en">zoomie</span> 字标组合，尺寸和间距整体缩至原版 80%。</p>
       <details>
         <summary>查看标识尺寸</summary>
-        <p>在 1080 × 1440 的画布上，猫头可见轮廓距左约 60 px、距顶约 36 px，与标题相距至少约 60 px。这组海报的猫头宽约 58 px，距字标约 14 px。单独猫头宽约 72 px。</p>
+        <p>按 1080 px 画宽量可见轮廓。猫头距左约 60 px、距顶约 36 px，标识下沿到标题至少约 60 px。组合中的猫头宽约 58 px，距字标约 14 px。单独猫头宽约 72 px。</p>
       </details>
     </article>
 
     <article>
-      <h3>安全区与单篇配色</h3>
-      <p>画布固定 1080 × 1440（3:4）。常规内容留边左右不少于 72 px、上下不少于 64 px。本系列标题与标识的留白见<a href="#sg-poster-alignment">标题对齐与留白</a>。关键文字与猫脸避开小红书右上角页码角标及底部互动浮层。</p>
-      <p>同一篇多图只用 1 套情绪色系，保持滑图连贯，不在一篇里混搭多套状态主色。</p>
+      <h3>一篇用一套色系</h3>
+      <p>同一篇笔记的封面和内页用同一套主色。按主题和画面氛围从<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=home#zoomie-official-palette">官方色板</a>选色。</p>
       <details>
-        <summary>查看 5 套情绪色系速查</summary>
+        <summary>查看 5 套色系的用途示例</summary>
         <ul class="swatches">
           <li><span class="swatch swatch-purple" aria-hidden="true"></span><strong>紫</strong>　品牌、平稳、工具</li>
           <li><span class="swatch swatch-yellow" aria-hidden="true"></span><strong>橙</strong>　困倦、低谷</li>
           <li><span class="swatch swatch-green" aria-hidden="true"></span><strong>绿</strong>　充沛、高峰</li>
           <li><span class="swatch swatch-pink" aria-hidden="true"></span><strong>粉</strong>　休息、周期</li>
-          <li><span class="swatch swatch-blue" aria-hidden="true"></span><strong>蓝</strong>　睡眠、数据、科普</li>
+          <li><span class="swatch swatch-blue" aria-hidden="true"></span><strong>蓝</strong>　睡眠、数据</li>
         </ul>
       </details>
     </article>
   </section>
 
   <section id="sg-layout">
-    <h2>封面与内页怎么排</h2>
+    <h2>版式与导出</h2>
     <article>
-      <h3>封面先过双列小图关</h3>
-      <p>封面决定点击，内页负责讲清。封面只留 1 个主视觉焦点，主标题尽量控制在 12 字以内，缩到手机双列瀑布流也能一眼读清。</p>
-      <p>按选题气质选封面型：实拍手腕或桌面、毛绒小猫情绪场景、强共鸣大字钩子，或重大节点的产品亮相。官号主页九宫格注意把图文卡与实拍、小猫场景错开，避免连续多篇同色大字海报。</p>
+      <h3>封面、内页与安全区</h3>
+      <p>封面只留一个主视觉，主标题尽量在 12 字内，按手机双列缩略图验收。内页每张只讲一件事，长段文字留在正文。</p>
+      <p>封面可用实拍、毛绒小猫、大字或产品画面。官号九宫格把图文卡与实拍、小猫场景错开，避免连续使用同色大字封面。</p>
+      <p>初稿导出 1080 × 1440 px（3∶4）PNG。常规内容左右至少留 72 px、上下至少留 64 px。关键字和猫脸避开右上页码与底部互动浮层。</p>
+      <p id="sg-donts">海报文案避开「微信」「评论区扣 X」及站外链接。</p>
     </article>
 
     <article id="sg-poster-alignment">
       <h3>标题对齐与留白</h3>
-      <p>同系列官号海报以 1080 × 1440 px 为基准。尺寸都从最终成图上的可见笔画量起，带描边的字量到描边外沿。以 3240 × 4320 px 导出时，以下距离乘以 3。</p>
-      <p><strong>标题上边距</strong>　从画布顶边量到主标题首行的可见上沿，统一为 157 px（3 倍图为 471 px）。01 的深紫描边也计入轮廓。左上品牌标识沿用原位，猫头距顶约 36 px，标识下沿到标题至少留约 60 px。</p>
-      <p><strong>居中标题</strong>　01–06、09、10 以整张画布为准。从最左、最右的可见笔画分别量到同侧画布边缘，两边留白之差不超过 1 px。每行按自身宽度单独居中，保留中英文词组完整。06 的主标题、段标题均按这条规则验收，正文按视觉重心微调。</p>
-      <p><strong>左对齐标题</strong>　07 以左上品牌猫头的可见左缘为基准。主标题与副标题各自的第一笔都落在这条线上。07 定稿中三处距画布左边均为 61 px。</p>
+      <p>海报库 01–07、09、10 按成图的可见笔画量，描边算到外沿。以下数值按 1080 px 画宽计，3240 px 原图乘以 3。</p>
+      <p><strong>上边距</strong>　主标题首行距画布顶边 157 px。</p>
+      <p><strong>居中</strong>　01–06、09、10 逐行对画布居中，左右留白之差 ≤ 1 px，换行时保留词组完整。06 的主标题和段标题同样验收，正文按视觉重心微调。</p>
+      <p><strong>左对齐</strong>　07 的主标题、副标题与猫头共用可见左缘，距画布左侧 61 px。</p>
       <div class="ref-strip">
         <figure>
           <a href="./catus-rhythm/posters/assets/xhs/launch/02-05-calendar-v11.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-05-calendar-v11.webp" alt="05 日历海报，标题左右留白各 87 px" width="600" height="800" loading="lazy"></a>
@@ -108,97 +164,73 @@
         </figure>
         <figure>
           <a href="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.png"><img src="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.webp" alt="07 困倦低谷海报，品牌猫头和两行标题共用左边线" width="600" height="800" loading="lazy"></a>
-          <figcaption><strong>07</strong> 猫头、主标题、副标题共用左边线。</figcaption>
+          <figcaption><strong>07</strong> 左对齐样张。</figcaption>
         </figure>
         <figure>
           <a href="./catus-rhythm/posters/assets/xhs/launch/recruit-dark-v28-3240.png"><img src="./catus-rhythm/posters/assets/xhs/launch/recruit-dark-v28-hd.webp" alt="09 招募海报，长短不同的两行标题分别居中" width="600" height="800" loading="lazy"></a>
           <figcaption><strong>09、10</strong> 首行两侧各 64 px，第二行两侧各约 173 px。</figcaption>
         </figure>
       </div>
-      <p class="edition ref-note">交稿前用原图量上边距和每行左右留白，再将整组缩到同一宽度并排检查。标题与设备叠放时，保住字形辨识度和屏幕里的关键内容。</p>
+      <p class="edition ref-note">用原图量边距，整组缩到同宽并排复核。01、02 的手机上沿可轻遮字脚，标题和屏幕关键内容须读得清。</p>
     </article>
 
     <article>
-      <h3>按主体和气氛选背景</h3>
-      <p>背景按本张的内容气氛决定。先看主体轮廓和标题是否清楚，再定颜色、纹理或场景。配色引用官方色板。</p>
+      <h3>背景</h3>
+      <p>按内容选渐变、纹理或场景，确保主体和标题清晰。小字放在干净、对比足够的区域。</p>
       <div class="ref-strip">
         <figure>
           <a href="./catus-rhythm/posters/assets/xhs/launch/02-02-energy-curve-v18-3240.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-02-energy-curve-v18-hd.webp" alt="02 浅紫渐变衬产品参考样张" width="600" height="800"></a>
           <figcaption><strong>02</strong> 浅紫渐变衬产品</figcaption>
         </figure>
         <figure>
-          <a href="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.webp" alt="06 深紫水纹居中分组参考样张" width="600" height="800"></a>
-          <figcaption><strong>06</strong> 深紫水纹 · 居中分组</figcaption>
+          <a href="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-06-beta-invite-v21.webp" alt="06 深紫水纹背景参考样张" width="600" height="800"></a>
+          <figcaption><strong>06</strong> 深紫水纹</figcaption>
         </figure>
         <figure>
-          <a href="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.png"><img src="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.webp" alt="07 暖色场景左排标题参考样张" width="600" height="800"></a>
-          <figcaption><strong>07</strong> 暖色场景 · 左排标题</figcaption>
+          <a href="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.png"><img src="./catus-rhythm/posters/assets/xhs/schedule/01-01-cover-v9.webp" alt="07 暖色场景背景参考样张" width="600" height="800"></a>
+          <figcaption><strong>07</strong> 暖色场景</figcaption>
         </figure>
       </div>
-      <p class="edition ref-note">点击样张查看排版与背景细节。左上标识按本页对应系列的尺寸制作。</p>
-      <a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=home#zoomie-official-palette">官方色板 ↗</a>
     </article>
   </section>
 
   <section id="sg-assets">
-    <h2>出图灵感、官方素材与实拍边界</h2>
+    <h2>选素材</h2>
     <dl class="assets">
-      <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/">社媒参考图 ↗</a></dt><dd>构思封面或内页时，可以看看相近题材的海报怎样安排标题、主体和留白，再按本篇文案排版。</dd></div>
-      <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-illustration-inspiration/">插画灵感 ↗</a></dt><dd>画状态猫或情绪场景时，可以参考角色的姿态、材质和光线，选一种能表达本篇情绪的画法。</dd></div>
-      <div><dt><a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">猫头与状态猫 ↗</a></dt><dd>绿猫充沛、紫猫平稳、杏橙猫偏低、粉猫恢复。按原稿中的状态选角色；场景优先查<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=illustrations">官方插画库</a>。</dd></div>
-      <div><dt><a id="app-screens-link" href="https://designonline-ui.vercel.app/portal/zoomie-app-screens/">App 截图素材 ↗</a></dt><dd>海报里的 App 画面统一从这里取图。按页面、猫咪状态、时段和深浅模式选图，下载原始 PNG 放入机框。关心页的双人 Memoji 仅用于模拟共享示意。</dd></div>
-      <div><dt><a href="#sg-product-capture">表盘截图与跨端核对</a></dt><dd>表盘从运行中的手表系统截取。手机与手表同框时核对两端时刻和状态；展示日历同步时核对实际写入的日历事件。</dd></div>
-      <div><dt><a href="https://designonline-ui.vercel.app/portal/catus-rhythm/watch-01/watch-images/#lavender-silicone">Apple Watch ↗</a></dt><dd>本系列使用浅紫云纹硅胶款。读表盘用 W01 正面，展示机身厚度可用 W02 斜侧面。</dd></div>
-      <div><dt>实拍照片</dt><dd>手腕、桌面、床头等生活实拍以自然窗光、干净背景、低饱和为主，不套厚重滤镜；需叠放文字时优先留出素净空白区。</dd></div>
-      <div><dt>AI 生成边界</dt><dd>AI 仅用于毛绒小猫场景或氛围底图，构图时预留文字空白区。绝不用 AI 直接生成 App 界面、表盘细节或海报中文。</dd></div>
+      <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/">社媒参考图 ↗</a></dt><dd>参考同类海报的标题、主体与留白。</dd></div>
+      <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-illustration-inspiration/">插画灵感 ↗</a></dt><dd>参考角色姿态、材质与光线。</dd></div>
+      <div><dt><a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">猫头与状态猫 ↗</a></dt><dd>按原稿选角色。绿猫充沛、紫猫平稳、杏橙猫偏低、粉猫恢复。场景先查<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=illustrations">官方插画库</a>。</dd></div>
+      <div id="sg-product-capture"><dt><a id="app-screens-link" href="https://designonline-ui.vercel.app/portal/zoomie-app-screens/">App 截图素材 ↗</a></dt><dd>产品宣传里的 App 截图直接使用这里的原始 PNG。双人 Memoji 仅作模拟共享示意。</dd></div>
+      <div><dt><a href="https://designonline-ui.vercel.app/portal/catus-rhythm/watch-01/watch-images/#lavender-silicone">Apple Watch ↗</a></dt><dd>本系列用浅紫云纹硅胶款。展示表盘用 W01 正面，展示厚度用 W02 斜侧面。表盘画面用手表系统原屏。</dd></div>
+      <div><dt>实拍照片</dt><dd>手腕、桌面、床头等实拍用自然窗光、干净背景和低饱和色调，避免厚滤镜。</dd></div>
+      <div><dt>AI 生成</dt><dd>仅用于毛绒小猫场景或氛围底图。App 界面和表盘用原屏，海报中文用规范字体排字。</dd></div>
     </dl>
-  </section>
-
-  <section id="sg-product-capture">
-    <h2>产品宣传截图标准</h2>
-    <p>素材库缺少所需画面时，按下列标准补拍原生 App 截图。将原始 PNG 和来源记录收入截图素材库后，再用于海报。</p>
-    <p><strong>展示实际计算或同步结果时，只有原始健康样本可以模拟。屏幕上的结果必须由完整产品通过正常流程生成。</strong></p>
-    <ol class="steps">
-      <li><strong>选对版本，使用隔离模拟器</strong>
-        <p>从干净的产品源码构建完整 Release 版，记录提交和构建号。用空白 iPhone 模拟器走正常启动、引导和授权；展示手表时，配对 watchOS 模拟器。宣传特定已分发版本时，另行核对截图构建与该版本的对应关系。全程无需个人手机或个人健康记录。</p></li>
-      <li><strong>只写健康输入，让 App 算结果</strong>
-        <p>通过 HealthKit 写入带时间戳、明确标为合成的原始样本，例如睡眠阶段、心率和心率变异性（HRV）。由 App 正常读取并算出精力曲线、分数、状态猫、时段和关心卡。需要某种猫时，选算法实际算出该状态的时刻。直接指定分数、曲线或回升文案的图只供内部排版。</p></li>
-      <li><strong>展示哪项功能，就验证到哪一步</strong>
-        <p>双设备同框时，确认手机经 WatchConnectivity 发出结果、手表收到并刷新表盘，再在同一分钟用系统截取两端原屏。核对日期、手机状态栏、曲线当前点、表盘时钟，以及两端的状态和下一次状态变化时间。宣传「对方能看到」时，还要用两个已授权的测试账号正常配对，在接收端看到对应关心卡；本机算出卡片只验证了计算。</p></li>
-      <li><strong>只排版，保留屏幕内容和依据</strong>
-        <p>整张系统原图置入机框，只做等比缩放、机框透视和边缘裁切。屏幕里的字、数值、猫和曲线随整张原图变换。禁止单独改字、补画曲线，或用旧合成图、网页设计稿、AI 重画的界面充当产品原屏。保存原始 PNG、截图时间与 SHA-256、样本来源、构建记录及相关计算或同步证据。交付前对照原屏检查高清成图和手机缩略图。</p></li>
-    </ol>
-    <p><strong>01《女性精力曲线》v22 验收实例。</strong>本张指定紫猫。App 读取 42 夜合成健康样本，算出 88 分、回升中、17:00 进入傍晚高峰。手机状态栏、曲线当前点和手表均为 15:48。这些数字是这次运行的结果。该次验证了本机关心卡计算和手表同步，跨账号接收尚未验证。</p>
-  </section>
-
-  <section id="sg-donts">
-    <h2>不做清单</h2>
-    <ul class="donts">
-      <li>单张图不塞两个主视觉焦点，不把长段正文硬塞进海报。</li>
-      <li>不在高干扰或低对比底图上直接叠小字。</li>
-      <li>同一篇多图不混用多套情绪主色。</li>
-      <li>不用 AI 生成 App 界面、表盘细节或中文标题。</li>
-      <li>图上不出现「微信」「评论区扣 X」或站外链接等平台红线。</li>
-    </ul>
+    <p class="edition ref-note">实拍或生成图需要叠字时，先留出对比足够的干净区域。</p>
   </section>
 
   <section id="sg-export">
-    <h2>精调后，怎样迭代这份规范？</h2>
-    <p>每轮 Suki 精调结束，把反复出现的问题或确认「以后都这样做」的新做法写回对应条目，并补充日期、适用范围和参考样张。</p>
-    <p>只针对这一张的特殊调整，留在当篇即可。Rik 每次出图前先扫一眼下方变更记录，让初版图越来越接近终稿、持续降低精调成本。</p>
-    <p>定稿合入 DesignOnline 的 <code>main</code> 后，官网自动同步。普通保存只更新本地草稿。</p>
-    <dl class="changelog">
+    <h2>维护与变更记录</h2>
+    <p>Suki 把可复用的精调写回对应条目，附日期、适用范围和样张。单张例外留在当篇。定稿合入 DesignOnline 的 <code>main</code> 后同步官网。</p>
+    <details>
+      <summary>查看变更记录</summary>
+      <dl class="changelog">
+        <div><dt>2026-12-05</dt><dd>四类出图做法全部展开，补充构图参考、官方素材入口和 IP 用法。</dd></div>
+        <div><dt>2026-12-05</dt><dd>删除产品截图采集与验收流程，统一从 App 截图素材取图。</dd></div>
+        <div><dt>2026-12-05</dt><dd>明确审稿台交接流程，移除流程样张，简化配色说明。</dd></div>
         <div><dt>2026-12-05</dt><dd>大标题、英文和数字改为阿里妈妈数黑体 Bold，其他文字改为 HarmonyOS Sans SC。海报库 01–07、09、10 同步换字。</dd></div>
-      <div><dt>2026-12-04</dt><dd>新增「社媒参考图」和「插画灵感」两个出图灵感来源，可从选材章节直接打开。</dd></div>
-      <div><dt>2026-12-04</dt><dd>九张官号海报统一标题上边距，并按可见字面验收居中与左对齐。已收录 05、07、09 的定稿示例。</dd></div>
-      <div><dt>2026-12-04</dt><dd>官号海报中文定为寒蝉圆黑体，英文和数字定为 Figtree。01–07、09、10 已按此标准排字。</dd></div>
-      <div><dt>2026-12-04</dt><dd>初版图示例更新为 01《女性精力曲线》v28。字样与背景参考同步至海报库的 02 v13、06 v17、07 v6。</dd></div>
-      <div><dt>2026-12-03</dt><dd>海报中的 App 画面统一从「App 截图素材」下载原始 PNG，新增画面先补拍入库。</dd></div>
-      <div><dt>2026-12-03</dt><dd>补充产品宣传截图标准，明确原始健康样本、正式计算、跨端同步及原屏留档的要求。01 v22 为验收实例。</dd></div>
-      <div><dt>2026-12-03</dt><dd>09、10 两张星夜招募海报沿用同尺寸的反白猫头与白色字标。</dd></div>
-      <div><dt>2026-12-03</dt><dd>海报库 01–07 选用《今日精力曲线》的 80% 猫头与字标组合，沿用原左上定位及各张配色。</dd></div>
-      <div><dt>2026-12-03</dt><dd>对齐新协作流（Rik 按规范出初版图 → Suki 精调 → 反馈写回规范）；社媒海报左上标识统一改为单独猫头；补充官号与个人号边界、封面双列标准、安全区、实拍/AI 边界与不做清单。</dd></div>
-    </dl>
+        <div><dt>2026-12-05</dt><dd>更正开发者个人号的标识说明。</dd></div>
+        <div><dt>2026-12-04</dt><dd>合并重复说明，将规则集中到对应章节。</dd></div>
+        <div><dt>2026-12-04</dt><dd>新增「社媒参考图」和「插画灵感」两个出图灵感来源，可从选材章节直接打开。</dd></div>
+        <div><dt>2026-12-04</dt><dd>九张官号海报统一标题上边距，并按可见字面验收居中与左对齐。已收录 05、07、09 的定稿示例。</dd></div>
+        <div><dt>2026-12-04</dt><dd>官号海报中文定为寒蝉圆黑体，英文和数字定为 Figtree。01–07、09、10 已按此标准排字。</dd></div>
+        <div><dt>2026-12-04</dt><dd>初版图示例更新为 01《女性精力曲线》v28。字样与背景参考同步至海报库的 02 v13、06 v17、07 v6。</dd></div>
+        <div><dt>2026-12-03</dt><dd>海报中的 App 画面统一从「App 截图素材」下载原始 PNG，新增画面先补拍入库。</dd></div>
+        <div><dt>2026-12-03</dt><dd>补充产品宣传截图标准，明确原始健康样本、正式计算、跨端同步及原屏留档的要求。01 v22 为验收实例。</dd></div>
+        <div><dt>2026-12-03</dt><dd>09、10 两张星夜招募海报沿用同尺寸的反白猫头与白色字标。</dd></div>
+        <div><dt>2026-12-03</dt><dd>海报库 01–07 选用《今日精力曲线》的 80% 猫头与字标组合，沿用原左上定位及各张配色。</dd></div>
+        <div><dt>2026-12-03</dt><dd>对齐新协作流（Rik 按规范出初版图 → Suki 精调 → 反馈写回规范）；社媒海报左上标识统一改为单独猫头；补充官号与个人号边界、封面双列标准、安全区、实拍/AI 边界与不做清单。</dd></div>
+      </dl>
+    </details>
     <a class="gallery-link" href="./?brand=zoomie&amp;view=posters">查看本地海报库 ↗</a>
   </section>
 </main>
@@ -225,7 +257,11 @@
   const gallery = document.getElementById('app-screens-link');
   if (!location.pathname.includes('/portal/')) {
     const website = 'https://designonline-ui.vercel.app/portal/';
-    for (const el of document.querySelectorAll('[href^="./catus-rhythm/posters/"], [src^="./catus-rhythm/posters/"]')) {
+    const assets = document.querySelectorAll(
+      '[href^="./catus-rhythm/posters/"], [src^="./catus-rhythm/posters/"], ' +
+      '[src^="./zoomie-social-references/"]'
+    );
+    for (const el of assets) {
       const attr = el.hasAttribute('href') ? 'href' : 'src';
       el.setAttribute(attr, new URL(el.getAttribute(attr), website).href);
     }
