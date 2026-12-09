@@ -18,7 +18,7 @@
 
   <section id="sg-agent">
     <h2>发给 Agent 的提示词</h2>
-    <p id="agent-prompt">按原稿和这份规范，从官方素材库选图，制作小红书官号海报初稿。<br><a href="https://designonline-ui.vercel.app/portal/zoomie-social-guide">https://designonline-ui.vercel.app/portal/zoomie-social-guide</a></p>
+    <p id="agent-prompt">按原稿和这份规范，从官方素材库选图，制作小红书官号海报初稿。背景优先从背景模版库中选。<br><a href="https://designonline-ui.vercel.app/portal/zoomie-social-guide">https://designonline-ui.vercel.app/portal/zoomie-social-guide</a></p>
     <button type="button" id="copy-prompt" hidden>复制提示词</button>
     <span class="edition" role="status" id="copy-status"></span>
   </section>
@@ -177,9 +177,9 @@
       <p class="edition ref-note">用原图量边距，整组缩到同宽并排复核。01、02 的手机上沿可轻遮字脚，标题和屏幕关键内容须读得清。</p>
     </article>
 
-    <article>
+    <article id="sg-background">
       <h3>背景</h3>
-      <p>按内容选渐变、纹理或场景，确保主体和标题清晰。小字放在干净、对比足够的区域。</p>
+      <p>做小红书海报时，优先按本篇主色从<a href="https://designonline-ui.vercel.app/portal/zoomie-background-templates/">背景模版库</a>选底图。按内容选渐变、纹理或场景，确保主体和标题清晰。小字放在干净、对比足够的区域。</p>
       <div class="ref-strip">
         <figure>
           <a href="./catus-rhythm/posters/assets/xhs/launch/02-02-energy-curve-v18-3240.png"><img src="./catus-rhythm/posters/assets/xhs/launch/02-02-energy-curve-v18-hd.webp" alt="02 浅紫渐变衬产品参考样张" width="600" height="800"></a>
@@ -200,6 +200,7 @@
   <section id="sg-assets">
     <h2>选素材</h2>
     <dl class="assets">
+      <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-background-templates/">背景模版库 ↗</a></dt><dd>按色系浏览、按纹理筛选，点击预览即可取用 1080 × 1440 px 的无字磨砂 PNG。</dd></div>
       <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-social-references/">社媒参考图 ↗</a></dt><dd>参考同类海报的标题、主体与留白。</dd></div>
       <div><dt><a href="https://designonline-ui.vercel.app/portal/zoomie-illustration-inspiration/">插画灵感 ↗</a></dt><dd>参考角色姿态、材质与光线。</dd></div>
       <div><dt><a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=logo">猫头与状态猫 ↗</a></dt><dd>按原稿选角色。绿猫充沛、紫猫平稳、杏橙猫偏低、粉猫恢复。场景先查<a href="https://designonline-ui.vercel.app/portal/?brand=zoomie&amp;view=illustrations">官方插画库</a>。</dd></div>
@@ -217,6 +218,7 @@
     <details>
       <summary>查看变更记录</summary>
       <dl class="changelog">
+        <div><dt>2026-12-09</dt><dd>新增背景模版库入口，小红书海报优先使用库中的底图。</dd></div>
         <div><dt>2026-12-07</dt><dd>科普图解更新封面和内页规则。标题句式灵活，内页按内容选图形，少用文字，省去「示意」标签。</dd></div>
         <div><dt>2026-12-06</dt><dd>新海报保留底图和可编辑文字层，改字后可在本地重新导出。</dd></div>
         <div><dt>2026-12-05</dt><dd>四类出图做法全部展开，补充构图参考、官方素材入口和 IP 用法。</dd></div>
